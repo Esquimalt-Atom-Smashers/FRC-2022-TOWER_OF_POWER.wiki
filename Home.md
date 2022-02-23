@@ -3,5 +3,4 @@
 This is the home page for the Tower of Power wiki.
 
 ## Pages
-[page1]
-[page2]
+[page1](https://github.com/Esquimalt-Atom-Smashers/TowerofPower/wiki/page1)
