@@ -1,0 +1,7 @@
+Step 1:
+Find the component that is being executed.
+
+Step 2:
+'''java
+robot.setOnButtonPressed(1, Even
+'''
