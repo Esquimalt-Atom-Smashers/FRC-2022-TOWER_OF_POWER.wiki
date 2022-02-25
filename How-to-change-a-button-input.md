@@ -4,6 +4,7 @@
 Find the component that is being executed.
 
 ## Step 2:
+Find these lines:
 ```java
 robot.setOnButtonPressed(8, EventHandler.combineAndCreate(event -> {
    // Stuff to be executed
