@@ -13,4 +13,5 @@ robot.setOnButtonPressed(8, EventHandler.combineAndCreate(event -> {
 }
 ```
 ## Step 3:
-Change the number to what you want is to be
+Change the number (8) to what you want is to be.
+You can find a list of what the button IDs are here.
