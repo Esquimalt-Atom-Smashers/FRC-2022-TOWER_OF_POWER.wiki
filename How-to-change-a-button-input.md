@@ -1,9 +1,15 @@
 # -- This page is under construction -- 
-Step 1:
+
+## Step 1:
 Find the component that is being executed.
 
-Step 2:
+## Step 2:
 ```java
 robot.setOnButtonPressed(8, EventHandler.combineAndCreate(event -> {
-  // Stuff to be executed
+   // Stuff to be executed
+}, () -> {
+   // Stuff to be executed when the button is not pressed
+}
 ```
+## Step 3:
+Change the number to what you want is to be
