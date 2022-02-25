@@ -16,11 +16,11 @@ robot.setOnButtonPressed(8, EventHandler.combineAndCreate(event -> {
 Change the number (8) to what you want is to be.
 <details> <summary> This is a list of button IDs. </summary> 
 <ul>
-<li> 0 - A </li>
-<li> 1 - B </li>
+<li> 0 - A
+<li> 1 - B
 <li> 2 - X </li>
 <li> 3 - Y </li>
 <li> 4 - Left bumper </li>
-<li> 4 - Right bumper </li>
+<li> 5 - Right bumper </li>
 <ul>
 </details>
