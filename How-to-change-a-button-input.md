@@ -9,7 +9,7 @@ Find these lines:
 robot.setOnButtonPressed(8, EventHandler.combineAndCreate(event -> {
    // Stuff to be executed when the button is pressed
 }, () -> {
-   // Stuff to be executed when the button is **not** pressed
+   // Stuff to be executed when the button is not pressed
 }
 ```
 ## Step 3:
