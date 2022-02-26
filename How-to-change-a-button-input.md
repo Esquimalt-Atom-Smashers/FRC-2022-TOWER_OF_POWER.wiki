@@ -1,4 +1,4 @@
-# -- This page is under construction -- 
+# - This page is under construction - 
 
 ## Step 1:
 Find the component that is being executed.
@@ -13,18 +13,4 @@ robot.setOnButtonPressed(8, EventHandler.combineAndCreate(event -> {
 }
 ```
 ## Step 3:
-Change the number (8) to what you want is to be.
-<details> <summary> This is a list of button IDs. </summary> 
-<ul>
-<li> 0 - A
-<li> 1 - B
-<li> 2 - X
-<li> 3 - Y
-<li> 4 - Left bumper
-<li> 5 - Right bumper
-<li> 6 - Back button
-<li> 7 - Start button
-<li> 8 - Push down left joystick
-<li> 9 - Push down right joystick
-<ul>
-</details>
+Change the number (8) to what you want is to be. You can find a list of the button IDs [here](https://github.com/Esquimalt-Atom-Smashers/TowerofPower/wiki/Gamepad-Mapping#this-is-a-list-of-the-button-ids)
