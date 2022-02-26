@@ -12,7 +12,7 @@
 <li> 8 - Push down left joystick
 <li> 9 - Push down right joystick
 </ul>
-[Image](https://m.media-amazon.com/images/I/71uoG-y-bEL._AC_SY450_.jpg)
+[Image](https://www.thesource.ca/medias/20190704110014-2619703-A.jpg-mediaConversion-640-x-480-0?context=bWFzdGVyfGltYWdlc3wxNDU1MTd8aW1hZ2UvanBlZ3xpbWFnZXMvaDg4L2gwOC85MTY4NjQwNzA0NTQyLmpwZ3wzNjQ5ZmI4MGIwYTY0NjZlNmM3ZTExYWFhOTE5NmUzN2RiNGRmODkyYmFmNzcyYzM2ODk1OGIzZTlhNjFlYTgw)
 
 ## This is a list of the axes IDs:
 <ul>
