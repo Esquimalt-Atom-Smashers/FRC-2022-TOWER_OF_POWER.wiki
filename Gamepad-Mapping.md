@@ -1,4 +1,4 @@
-# This is the mapping for the Gamepad button and axes
+# Gamepad button and axes mapping
 ## This is a list of the button IDs:
 <ul>
 <li> 0 - A
