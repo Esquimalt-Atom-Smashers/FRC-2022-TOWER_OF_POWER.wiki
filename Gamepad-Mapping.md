@@ -12,6 +12,7 @@
 <li> 8 - Push down left joystick
 <li> 9 - Push down right joystick
 </ul>
+
 ## This is a list of the axes IDs:
 <ul>
 <li> 0 - The left joystick left and right
