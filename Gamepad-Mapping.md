@@ -24,5 +24,5 @@
 </ul>
 
 <details><summary> Here is one of the gamepads we use </summary>
-<img src= "https://ibb.co/rkrvgF7">
+<img src= "https://i.ibb.co/Y2sb6PR/controller.png">
 </details>
