@@ -26,6 +26,7 @@
 <details><summary> Here is one of the gamepads we use </summary>
 <img src= "https://i.ibb.co/Y2sb6PR/controller.png">
 </details
-<details><summary> No </summary>
-[Skills-4 png](https://user-images.githubusercontent.com/77417594/157331180-e511afcd-7e19-42c6-b216-24e4b56a52ee.png)
-</details>
+
+
+![Skills-4 png](https://user-images.githubusercontent.com/77417594/157331392-f4aab5d5-dcca-4a0a-bb2b-6e89d3509e76.png)
+
