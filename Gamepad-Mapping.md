@@ -25,8 +25,4 @@
 
 <details><summary> Here is one of the gamepads we use </summary>
 <img src= "https://i.ibb.co/Y2sb6PR/controller.png">
-</details
-
-
-![Skills-4 png](https://user-images.githubusercontent.com/77417594/157331392-f4aab5d5-dcca-4a0a-bb2b-6e89d3509e76.png)
-
+</details>
